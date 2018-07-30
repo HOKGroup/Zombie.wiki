@@ -24,7 +24,15 @@ ZombieService allows you to log events to an endpoint/WebService. If you have a 
     "message" : "This is some message!"
 }
 ```
-All parameters are of type `String` except `createdAt` which is of type `DateTime`. 
 
+* `source` - this is a Namespace\Class\Method and a line number that the exception or log event occurred at.
+* `exception` - this is the actual exception message that was generated.
+* `machine` - `Environment.MachineName` which helps identify what computer the issue occurred on when we are distributing Zombie across a larger company. 
+* `level` - level of the log event: `Info`, `Debug`, `Fatal` etc.
+* `version` - version of the EXE that the log occurred in. In this case it would be version of the Zombie Service. 
+* `createdAt` - a timestamp
+* `message` - either a message when `level` was `info` since no exception occurred, or the message that was created with the exception.
+
+In my case I setup a MEAN app (Node.js and MongoDB), and just created a new collection in the Database to store the logs in. You can use these logs to monitor the state of whatever ZombieService was supposed to keep up to date. In my case I am distributing Revit plug-ins.
 
  
