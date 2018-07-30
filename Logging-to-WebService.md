@@ -1,6 +1,6 @@
 ZombieService allows you to log events to an endpoint/WebService. If you have a WebService setup that accepts a HTTP POST request, then ZombieService can log to it. Here's what to expect and how to set it up: 
 
-# Setup ZombieService so that it sends POST requests on log events.
+## Setup ZombieService so that it sends POST requests on log events.
 
 1. First we need to tell ZombieService that we even want to log to a database/web service. By default ZombieService will be setup to only log to a local file. That file will be located in a `{basedir}/logs`. In order to add a webservice to it, just add a 4th argument to the command line arguments when Zombie Service is launched. 
 
@@ -11,7 +11,7 @@ ZombieService allows you to log events to an endpoint/WebService. If you have a 
 * Third argument is an Access Token for a GitHub repo that Zombie will pull Releases from.
 * Fourth argument is a path to Web Service REST API endpoint that is capable of consuming a **POST** request. An example of such endpoint: `http://localhost:8080/api/v2/zombielogs`
 
-# Setup a Schema for the database. Here's what the JSON payload will look like: 
+## Setup a Schema for the database. Here's what the JSON payload will look like: 
 
 ```
 {
