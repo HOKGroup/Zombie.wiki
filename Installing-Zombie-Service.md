@@ -22,9 +22,11 @@ Welcome screen. Nothing important happens here.
 <p align="center">
   <img width="600" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_2.PNG">
 </p>
+License agreement page. Please say you agree to the MIT license and rules to proceed. 
 <p align="center">
   <img width="600" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_3.PNG">
 </p>
+Fill out the settings. These are quite important. For more info see here: 
 <p align="center">
   <img width="600" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_4.PNG">
 </p>
