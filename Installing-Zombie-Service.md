@@ -18,6 +18,7 @@ Simply double slick the `ZombieInstaller.msi` and you will be presented with a s
 <p align="center">
   <img width="600" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_1.PNG">
 </p>
+Welcome screen. Nothing important happens here. 
 <p align="center">
   <img width="600" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_2.PNG">
 </p>
