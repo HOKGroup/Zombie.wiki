@@ -18,3 +18,12 @@ Simply double slick the `ZombieInstaller.msi` and you will be presented with a s
 <p align="center">
   <img width="500" height="500" src="/_info/install_1.PNG">
 </p>
+<p align="center">
+  <img width="500" height="500" src="/_info/install_2.PNG">
+</p>
+<p align="center">
+  <img width="500" height="500" src="/_info/install_3.PNG">
+</p>
+<p align="center">
+  <img width="500" height="500" src="/_info/install_4.PNG">
+</p>
