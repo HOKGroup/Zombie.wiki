@@ -16,14 +16,14 @@ Silent install is pretty useful when Zombie is being deployed to users via batch
 Simply double slick the `ZombieInstaller.msi` and you will be presented with a series of windows: 
 
 <p align="center">
-  <img width="500" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_1.PNG">
+  <img width="600" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_1.PNG">
 </p>
 <p align="center">
-  <img width="500" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_2.PNG">
+  <img width="600" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_2.PNG">
 </p>
 <p align="center">
-  <img width="500" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_3.PNG">
+  <img width="600" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_3.PNG">
 </p>
 <p align="center">
-  <img width="500" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_4.PNG">
+  <img width="600" height="500" src="https://github.com/HOKGroup/Zombie/blob/master/_info/install_4.PNG">
 </p>
