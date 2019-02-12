@@ -15,3 +15,6 @@ Silent install is pretty useful when Zombie is being deployed to users via batch
 
 Simply double slick the `ZombieInstaller.msi` and you will be presented with a series of windows: 
 
+<p align="center">
+  <img width="500" height="500" src="/_info/install_1.PNG">
+</p>
