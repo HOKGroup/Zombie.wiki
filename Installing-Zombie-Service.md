@@ -9,7 +9,7 @@ Launch the command line tool, or PowerShell, and type this in:
 
 `msiexec /i ZombieInstaller.msi /quiet /qn SETTINGS_PATH="<path to settings>" ACCESS_TOKEN="<access token>" WEB_SERVICE_ENDPOINT="<path to logging service>"`
 
-Silent install is pretty useful when Zombie is being deployed to users via batch scripts. It doesn't show the UI, and just takes place in the background. You can optionally pass `\log` argument followed by a path like so: `\log "C:\Some Path.txt"` to generate a log file for the install process. 
+Silent install is pretty useful when Zombie is being deployed to users via batch scripts. It doesn't show the UI, and just takes place in the background. You can optionally pass `/log` argument followed by a path like so: `/log "C:\Some Path.txt"` to generate a log file for the install process. 
 
 ## UI Installer
 
